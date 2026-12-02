@@ -1,0 +1,39 @@
+# CMake 빌드 폴더 (build-student 포함)
+build*/
+out/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# vcpkg
+vcpkg_installed/
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.VC.db
+*.ipch
+*.sln.docstates
+
+# MSVC 빌드 결과물
+*.exe
+*.ilk
+*.pdb
+*.obj
+*.tlog
+*.recipe
+*.lastbuildstate
+*.log
+x64/
+Debug/
+Release/
+MinSizeRel/
+RelWithDebInfo/
+
+# 에디터/OS
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini

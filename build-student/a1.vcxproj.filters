@@ -1,45 +1,45 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <ClCompile Include="C:\Users\BCA-PC08\Desktop\GraphicsAssignments\student\a1\main.cpp">
+    <ClCompile Include="D:\GraphicsAssignments\student\a1\main.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="C:\Users\BCA-PC08\Desktop\GraphicsAssignments\support\image.cpp">
+    <ClCompile Include="D:\GraphicsAssignments\support\image.cpp">
       <Filter>Support</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="C:\Users\BCA-PC08\Desktop\GraphicsAssignments\student\a1\scene.frag">
+    <ClInclude Include="D:\GraphicsAssignments\student\a1\scene.frag">
       <Filter>Shaders</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\BCA-PC08\Desktop\GraphicsAssignments\student\a1\scene.vert">
+    <ClInclude Include="D:\GraphicsAssignments\student\a1\scene.vert">
       <Filter>Shaders</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\BCA-PC08\Desktop\GraphicsAssignments\support\course.hpp">
+    <ClInclude Include="D:\GraphicsAssignments\support\course.hpp">
       <Filter>Support</Filter>
     </ClInclude>
-    <ClInclude Include="C:\Users\BCA-PC08\Desktop\GraphicsAssignments\student\a1\mesh.hpp">
+    <ClInclude Include="D:\GraphicsAssignments\student\a1\mesh.hpp">
       <Filter>Assignments\a1</Filter>
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <CustomBuild Include="C:\Users\BCA-PC08\Desktop\GraphicsAssignments\CMakeLists.txt" />
+    <CustomBuild Include="D:\GraphicsAssignments\CMakeLists.txt" />
   </ItemGroup>
   <ItemGroup>
     <Filter Include="Assignments">
-      <UniqueIdentifier>{ED2D2F46-5D4B-396D-9772-43F0C7B86AFE}</UniqueIdentifier>
+      <UniqueIdentifier>{1C42EC34-376D-3CCE-A3D6-5E8A2FCCA2B1}</UniqueIdentifier>
     </Filter>
     <Filter Include="Assignments\a1">
-      <UniqueIdentifier>{1D2F7897-EAA1-3287-A0F0-E05E92FBF1A5}</UniqueIdentifier>
+      <UniqueIdentifier>{1398F162-4468-3523-A0AF-7A8FA67DEE58}</UniqueIdentifier>
     </Filter>
     <Filter Include="Shaders">
-      <UniqueIdentifier>{C918F019-A024-3AF4-8AEF-B00314081218}</UniqueIdentifier>
+      <UniqueIdentifier>{7EECC5F1-A18D-321B-B7A7-A852D7A8053C}</UniqueIdentifier>
     </Filter>
     <Filter Include="Source Files">
-      <UniqueIdentifier>{A6EABE1F-EC37-3426-9525-7727EE6FCFA5}</UniqueIdentifier>
+      <UniqueIdentifier>{3866BC60-D169-33C4-B1DF-33C2462FF0C2}</UniqueIdentifier>
     </Filter>
     <Filter Include="Support">
-      <UniqueIdentifier>{7C235167-0F11-3556-97B6-60DB58634195}</UniqueIdentifier>
+      <UniqueIdentifier>{AA715FC6-9F97-3E1B-A299-13EEB021F48F}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

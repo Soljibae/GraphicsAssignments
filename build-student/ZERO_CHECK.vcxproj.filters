@@ -1,13 +1,13 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <CustomBuild Include="C:\Users\BCA-PC08\Desktop\GraphicsAssignments\build-student\CMakeFiles\fdd2af1935cf9740414c2a0df39d93eb\generate.stamp.rule">
+    <CustomBuild Include="D:\GraphicsAssignments\build-student\CMakeFiles\fed95be987afe74fd975d35433a4edb4\generate.stamp.rule">
       <Filter>CMake Rules</Filter>
     </CustomBuild>
   </ItemGroup>
   <ItemGroup>
     <Filter Include="CMake Rules">
-      <UniqueIdentifier>{95376176-367F-3EA4-A14D-7D56995B821B}</UniqueIdentifier>
+      <UniqueIdentifier>{4764E8B5-63D3-34B8-B8A3-D8DCE03EA72A}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>

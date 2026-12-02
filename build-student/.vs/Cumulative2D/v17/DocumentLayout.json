@@ -1,12 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\BCA-PC08\\Desktop\\GraphicsAssignments\\build-student\\",
+  "WorkspaceRootPath": "D:\\GraphicsAssignments\\build-student\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{C87A6E44-5DFF-30B6-A0EF-0CA5A68577F7}|a1.vcxproj|C:\\Users\\BCA-PC08\\Desktop\\GraphicsAssignments\\student\\a1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{DAAAC9CD-66A5-373D-A409-DB3005BC89C4}|a1.vcxproj|D:\\GraphicsAssignments\\student\\a1\\mesh.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{C87A6E44-5DFF-30B6-A0EF-0CA5A68577F7}|a1.vcxproj|C:\\Users\\BCA-PC08\\Desktop\\GraphicsAssignments\\student\\a1\\mesh.hpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{DAAAC9CD-66A5-373D-A409-DB3005BC89C4}|a1.vcxproj|D:\\GraphicsAssignments\\student\\a1\\scene.vert||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAAC9CD-66A5-373D-A409-DB3005BC89C4}|a1.vcxproj|D:\\GraphicsAssignments\\student\\a1\\scene.frag||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAAAC9CD-66A5-373D-A409-DB3005BC89C4}|a1.vcxproj|D:\\GraphicsAssignments\\student\\a1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
   ],
   "DocumentGroupContainers": [
@@ -16,32 +22,58 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "main.cpp",
-              "DocumentMoniker": "C:\\Users\\BCA-PC08\\Desktop\\GraphicsAssignments\\student\\a1\\main.cpp",
-              "RelativeDocumentMoniker": "..\\student\\a1\\main.cpp",
-              "ToolTip": "C:\\Users\\BCA-PC08\\Desktop\\GraphicsAssignments\\student\\a1\\main.cpp",
-              "RelativeToolTip": "..\\student\\a1\\main.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-11T09:00:16.188Z",
+              "DocumentIndex": 1,
+              "Title": "scene.vert",
+              "DocumentMoniker": "D:\\GraphicsAssignments\\student\\a1\\scene.vert",
+              "RelativeDocumentMoniker": "..\\student\\a1\\scene.vert",
+              "ToolTip": "D:\\GraphicsAssignments\\student\\a1\\scene.vert",
+              "RelativeToolTip": "..\\student\\a1\\scene.vert",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-23T18:05:49.412Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "mesh.hpp",
-              "DocumentMoniker": "C:\\Users\\BCA-PC08\\Desktop\\GraphicsAssignments\\student\\a1\\mesh.hpp",
-              "RelativeDocumentMoniker": "..\\student\\a1\\mesh.hpp",
-              "ToolTip": "C:\\Users\\BCA-PC08\\Desktop\\GraphicsAssignments\\student\\a1\\mesh.hpp",
-              "RelativeToolTip": "..\\student\\a1\\mesh.hpp",
+              "DocumentIndex": 2,
+              "Title": "scene.frag",
+              "DocumentMoniker": "D:\\GraphicsAssignments\\student\\a1\\scene.frag",
+              "RelativeDocumentMoniker": "..\\student\\a1\\scene.frag",
+              "ToolTip": "D:\\GraphicsAssignments\\student\\a1\\scene.frag",
+              "RelativeToolTip": "..\\student\\a1\\scene.frag",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-23T18:05:48.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "mesh.hpp",
+              "DocumentMoniker": "D:\\GraphicsAssignments\\student\\a1\\mesh.hpp",
+              "RelativeDocumentMoniker": "..\\student\\a1\\mesh.hpp",
+              "ToolTip": "D:\\GraphicsAssignments\\student\\a1\\mesh.hpp",
+              "RelativeToolTip": "..\\student\\a1\\mesh.hpp",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAAC0AAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-11T09:00:13.611Z",
+              "WhenOpened": "2026-11-23T18:05:47.701Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "main.cpp",
+              "DocumentMoniker": "D:\\GraphicsAssignments\\student\\a1\\main.cpp",
+              "RelativeDocumentMoniker": "..\\student\\a1\\main.cpp",
+              "ToolTip": "D:\\GraphicsAssignments\\student\\a1\\main.cpp",
+              "RelativeToolTip": "..\\student\\a1\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-23T18:03:02.53Z",
               "EditorCaption": ""
             }
           ]
